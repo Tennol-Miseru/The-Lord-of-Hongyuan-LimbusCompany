@@ -1,0 +1,26 @@
+{
+  "parent": "builtin/entity",
+  "gui_light": "front",
+  "textures": {
+    "particle": "hongyuan:item/robe"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        7,
+        -14,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.59,
+        0.59,
+        0.59
+      ]
+    }
+  }
+}

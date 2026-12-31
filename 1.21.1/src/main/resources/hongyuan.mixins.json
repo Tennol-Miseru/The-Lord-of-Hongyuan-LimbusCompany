@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "dev.hongyuan.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PlayerDataMixin",
+    "TimeStopMixin",
+    "ProjectionMixin",
+    "ProjectionExplosionMixin"
+  ],
+  "client": [
+    "InputMixin",
+    "SlotMixin",
+    "PoseMixin",
+    "RobeMixin",
+    "HandMixin",
+    "TrackedVoiceMixin",
+    "DanceCameraMixin",
+    "CameraHandMixin",
+    "WholeBodyMixin",
+    "StepMixin",
+    "ShotHudMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

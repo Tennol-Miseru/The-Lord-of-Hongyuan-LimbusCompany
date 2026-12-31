@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+素材/
+*.log
+__pycache__/
+.tools/
+dist/

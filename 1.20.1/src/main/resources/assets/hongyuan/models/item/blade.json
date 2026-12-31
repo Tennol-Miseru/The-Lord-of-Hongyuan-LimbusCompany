@@ -1,0 +1,145 @@
+{
+  "parent": "builtin/entity",
+  "gui_light": "front",
+  "textures": {
+    "particle": "hongyuan:item/blade"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        5,
+        -45
+      ],
+      "translation": [
+        0,
+        -1.19,
+        0
+      ],
+      "scale": [
+        0.441,
+        0.441,
+        0.441
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        -57
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.36,
+        0.36,
+        0.36
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        41
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.43,
+        0.43,
+        0.43
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        90,
+        54.7,
+        -112
+      ],
+      "translation": [
+        -1.33,
+        3,
+        -2
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -90,
+        -54.7,
+        -68
+      ],
+      "translation": [
+        -1.33,
+        3,
+        -2
+      ],
+      "scale": [
+        1.07,
+        1.07,
+        1.07
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        -67
+      ],
+      "translation": [
+        0,
+        13,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

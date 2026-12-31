@@ -1,0 +1,4 @@
+{
+  "required": true, "package": "dev.hongyuan.qa", "compatibilityLevel": "JAVA_21",
+  "client": ["FramePacing", "OffscreenWindow"], "injectors": { "defaultRequire": 1 }
+}

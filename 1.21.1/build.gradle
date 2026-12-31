@@ -1,0 +1,64 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.19.4'
+}
+
+version = project.mod_version + '+1.21.1'
+group = 'dev.hongyuan'
+repositories {
+    if (gradle.startParameter.offline && file('.tools/maven').isDirectory()) maven { url = uri('.tools/maven') }
+}
+base { archivesName = 'hongyuan-fabric' }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+loom {
+    runs {
+        gameTest {
+            server()
+            name 'Hongyuan game tests'
+            vmArg '-Dfabric-api.gametest'
+            vmArg '-Dfabric-api.gametest.report-file=reports/results.xml'
+            runDir 'build/gametest'
+        }
+    }
+}
+if(project.hasProperty('withTests')) {
+    sourceSets.main.java.srcDir('src/gametest/java')
+    // Compile the real client classes as well. The dedicated server only loads common mixins.
+}
+def pinNames=['hare','horse','serpent','rooster','ram']
+def includedPins = new groovy.json.JsonSlurper().parse(file('src/main/resources/hongyuan.roster.json'))
+processResources {
+    inputs.property 'roster',includedPins
+    exclude '**/sovereign.skeleton.json','**/geometry/sovereign.json','**/textures/gear/sovereign.png'
+    // Server tests and production read the exact same order and set of bridles.
+    (pinNames - includedPins).each { who ->
+        exclude "**/${who}_pin.json", "**/${who}_pin.png"
+    }
+    inputs.property 'version', project.version
+    inputs.property 'testMode', project.hasProperty('withTests')
+    filesMatching('fabric.mod.json') {
+        expand version: project.version
+        if (project.hasProperty('withTests')) filter { line -> line.replace('"fabric-gametest": []', '"fabric-gametest": ["dev.hongyuan.CourtTests"]') }
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
+}
+tasks.register('showClasspath') {
+    doLast { file('build/classpath.txt').text=sourceSets.main.compileClasspath.asPath }
+}
+
+if (project.hasProperty('clientQA')) apply from: 'tools/client.gradle'

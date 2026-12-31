@@ -1,0 +1,33 @@
+// Kept separate from release builds. No launcher profile or user saves are accessed.
+sourceSets.main.java.srcDir('src/qa/java')
+sourceSets.main.resources.srcDir('src/qa/resources')
+processResources {
+    inputs.property 'clientQA',true
+    filesMatching('fabric.mod.json') {
+        filter { line -> line.replace('"hongyuan.mixins.json"', '"hongyuan.mixins.json", "hongyuan.qa.mixins.json"') }
+        filter { line -> line.replace('"dev.hongyuan.client.CourtClient"', '"dev.hongyuan.client.CourtClient","dev.hongyuan.Rehearsal"') }
+    }
+}
+tasks.register('rehearse',JavaExec) {
+    dependsOn classes, generateRemapClasspath
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'net.fabricmc.loader.impl.launch.knot.KnotClient'
+    javaLauncher = javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(21) }
+    def scenario = project.findProperty('scenario')
+    def film = scenario in ['duetcamera','film','flock','zodiac','portraits','flight','handling','walking','sword']
+    workingDir = file(film ? 'build/'+scenario+'-qa' : 'build/client-qa')
+    if (film) environment 'ALSOFT_DRIVERS','null'
+    systemProperty 'hongyuan.capture', project.findProperty('capture') ?: '4'
+    systemProperty 'hongyuan.scenario', project.findProperty('scenario') ?: 'catalog'
+    doFirst {
+        workingDir.mkdirs()
+        def options = new File(workingDir, 'options.txt')
+        if (!options.exists()) options.text = 'lang:zh_cn\nrenderDistance:5\nguiScale:2\npauseOnLostFocus:false\nsoundCategory_music:0.0\nbobView:false\nenableVsync:false\nmaxFps:50\n'
+        if (film && !options.text.contains('tutorialStep:')) options.append('tutorialStep:none\n')
+    }
+    maxHeapSize = '2200m'
+    jvmArgs '-Dfabric.development=true', '-Dfile.encoding=UTF-8', '-Dfabric.defaultModDistributionNamespace=intermediary',
+            '-Dfabric.remapClasspathFile=' + file('.gradle/loom-cache/remapClasspath.txt').absolutePath
+    args '--assetsDir', project.property('localAssets'), '--assetIndex','17','--username','CourtTester',
+         '--version','1.21.1','--accessToken','0','--userType','legacy','--width','1120','--height','700','--gameDir',workingDir.absolutePath
+}

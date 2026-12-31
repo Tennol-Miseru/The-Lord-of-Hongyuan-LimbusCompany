@@ -1,0 +1,1720 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "鸿园的镜",
+  "front_gui_light": true,
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "type": "cube",
+      "name": "银镜与素铜背",
+      "uuid": "50932cc3-0e0c-5714-9b7a-fa76ed0a9f3e",
+      "from": [
+        3.87678,
+        6.23678,
+        7.62
+      ],
+      "to": [
+        12.12322,
+        14.48322,
+        8.32
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        45.0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            15.75,
+            0.25,
+            8.25,
+            7.75
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0.25,
+            0.25,
+            7.75,
+            7.75
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 01",
+      "uuid": "0e4abd2f-58fa-58ae-a8f3-d11ed01b9532",
+      "from": [
+        10.96,
+        9.031422,
+        7.46
+      ],
+      "to": [
+        11.94,
+        11.688578,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            4.25,
+            10.5,
+            5.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            5.5,
+            10.5,
+            4.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            9.5,
+            8.0,
+            8.25,
+            10.0
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 02",
+      "uuid": "6405a3ce-1b55-5d12-9b1c-0aee91257d5f",
+      "from": [
+        11.16851,
+        10.079674,
+        7.485
+      ],
+      "to": [
+        12.14851,
+        12.399535,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            4.25,
+            10.5,
+            5.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            5.5,
+            10.5,
+            4.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            9.5,
+            8.0,
+            8.25,
+            10.0
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 03",
+      "uuid": "94668968-f9e3-5d4f-b3b9-d670766a3eba",
+      "from": [
+        5.979629,
+        13.99322,
+        7.46
+      ],
+      "to": [
+        7.703281,
+        14.97322,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -45.0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.5,
+            10.5,
+            10.5,
+            11.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 04",
+      "uuid": "873e45a0-750c-5caf-83f6-5943ff1595eb",
+      "from": [
+        6.567847,
+        14.415222,
+        7.485
+      ],
+      "to": [
+        7.898824,
+        15.395222,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            8.5,
+            10.5,
+            10.5,
+            11.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 05",
+      "uuid": "1e4305a9-1e52-5fdb-a637-2fd259ba20c1",
+      "from": [
+        7.396241,
+        14.58,
+        7.46
+      ],
+      "to": [
+        8.603759,
+        15.56,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.5,
+            10.5,
+            10.5,
+            11.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 06",
+      "uuid": "16072532-6e24-502e-b25f-48067f2703b1",
+      "from": [
+        8.101176,
+        14.415222,
+        7.485
+      ],
+      "to": [
+        9.432153,
+        15.395222,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            6.25,
+            13.25,
+            8.0,
+            14.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            8.5,
+            10.5,
+            10.5,
+            11.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 07",
+      "uuid": "c7dd3340-fa85-571b-a02a-77828549b9c7",
+      "from": [
+        3.38678,
+        10.656719,
+        7.46
+      ],
+      "to": [
+        4.36678,
+        12.380371,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -45.0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            10.5,
+            4.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            4.25,
+            10.5,
+            5.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.25,
+            8.0,
+            9.5,
+            10.0
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 08",
+      "uuid": "c22ce280-b846-5fc3-bfcc-83fcdb4b8f0e",
+      "from": [
+        3.85149,
+        10.079674,
+        7.485
+      ],
+      "to": [
+        4.83149,
+        12.399535,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            5.5,
+            10.5,
+            4.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            4.25,
+            10.5,
+            5.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.25,
+            8.0,
+            9.5,
+            10.0
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 09",
+      "uuid": "e1d5003e-35ec-5729-bb10-dbbeff095400",
+      "from": [
+        4.06,
+        9.031422,
+        7.46
+      ],
+      "to": [
+        5.04,
+        11.688578,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            10.5,
+            2.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2.25,
+            10.5,
+            3.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.25,
+            8.0,
+            9.5,
+            10.0
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 10",
+      "uuid": "6cd844fd-8241-5f32-9eea-5f3c6a17c2d0",
+      "from": [
+        3.85149,
+        8.320465,
+        7.485
+      ],
+      "to": [
+        4.83149,
+        10.640326,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            1.5,
+            10.5,
+            0.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0.25,
+            10.5,
+            1.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.25,
+            8.0,
+            9.5,
+            10.0
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 11",
+      "uuid": "a1ff02df-1087-5803-a388-5a563be7afa3",
+      "from": [
+        8.296719,
+        5.74678,
+        7.46
+      ],
+      "to": [
+        10.020371,
+        6.72678,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -45.0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0.25,
+            14.5,
+            2.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0.25,
+            14.5,
+            2.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            11.75,
+            10.5,
+            10.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 12",
+      "uuid": "6cf48f48-c09e-5c57-aea4-b660d89e8136",
+      "from": [
+        8.101176,
+        5.324778,
+        7.485
+      ],
+      "to": [
+        9.432153,
+        6.304778,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2.25,
+            14.5,
+            4.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2.25,
+            14.5,
+            4.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            11.75,
+            10.5,
+            10.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 13",
+      "uuid": "a9d903ac-e00e-570b-a971-0aca258992f7",
+      "from": [
+        7.396241,
+        5.16,
+        7.46
+      ],
+      "to": [
+        8.603759,
+        6.14,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2.25,
+            14.5,
+            4.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            2.25,
+            14.5,
+            4.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            11.75,
+            10.5,
+            10.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 14",
+      "uuid": "d51d9e51-fff4-58d5-a616-db7c4dc03749",
+      "from": [
+        6.567847,
+        5.324778,
+        7.485
+      ],
+      "to": [
+        7.898824,
+        6.304778,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            4.25,
+            14.5,
+            6.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            4.25,
+            14.5,
+            6.0,
+            13.25
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.5,
+            11.75,
+            10.5,
+            10.5
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 15",
+      "uuid": "17566ce5-b772-52cb-9987-8990370e6b7b",
+      "from": [
+        11.63322,
+        8.339629,
+        7.46
+      ],
+      "to": [
+        12.61322,
+        10.063281,
+        8.54
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -45.0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            4.25,
+            10.5,
+            5.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            5.5,
+            10.5,
+            4.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            9.5,
+            8.0,
+            8.25,
+            10.0
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8.75,
+            14.0,
+            9.5,
+            14.75
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素铜边 16",
+      "uuid": "24ed6d66-774b-59f3-8407-9eebc13701d9",
+      "from": [
+        11.16851,
+        8.320465,
+        7.485
+      ],
+      "to": [
+        12.14851,
+        10.640326,
+        8.515
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            2.25,
+            10.5,
+            3.5,
+            12.5
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            3.5,
+            10.5,
+            2.25,
+            12.5
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            9.5,
+            8.0,
+            8.25,
+            10.0
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            8.5,
+            12.25,
+            10.5,
+            13.5
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    },
+    {
+      "type": "cube",
+      "name": "素柄",
+      "uuid": "68fd8ebc-363c-5fca-ab01-ab4dcbc62fb1",
+      "from": [
+        7.29,
+        -0.61,
+        7.535
+      ],
+      "to": [
+        8.71,
+        5.29,
+        8.465
+      ],
+      "origin": [
+        8.0,
+        10.36,
+        8.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "box_uv": false,
+      "autouv": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            10.0,
+            11.5,
+            15.75
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            11.5,
+            10.0,
+            13.0,
+            15.75
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            14.5,
+            10.0,
+            13.5,
+            15.75
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            13.5,
+            10.0,
+            14.5,
+            15.75
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            14.75,
+            10.75,
+            15.75,
+            11.75
+          ],
+          "texture": 0
+        }
+      },
+      "visibility": true,
+      "export": true,
+      "rescale": false
+    }
+  ],
+  "outliner": [
+    "50932cc3-0e0c-5714-9b7a-fa76ed0a9f3e",
+    "0e4abd2f-58fa-58ae-a8f3-d11ed01b9532",
+    "6405a3ce-1b55-5d12-9b1c-0aee91257d5f",
+    "94668968-f9e3-5d4f-b3b9-d670766a3eba",
+    "873e45a0-750c-5caf-83f6-5943ff1595eb",
+    "1e4305a9-1e52-5fdb-a637-2fd259ba20c1",
+    "16072532-6e24-502e-b25f-48067f2703b1",
+    "c7dd3340-fa85-571b-a02a-77828549b9c7",
+    "c22ce280-b846-5fc3-bfcc-83fcdb4b8f0e",
+    "e1d5003e-35ec-5729-bb10-dbbeff095400",
+    "6cd844fd-8241-5f32-9eea-5f3c6a17c2d0",
+    "a1ff02df-1087-5803-a388-5a563be7afa3",
+    "6cf48f48-c09e-5c57-aea4-b660d89e8136",
+    "a9d903ac-e00e-570b-a971-0aca258992f7",
+    "d51d9e51-fff4-58d5-a616-db7c4dc03749",
+    "17566ce5-b772-52cb-9987-8990370e6b7b",
+    "24ed6d66-774b-59f3-8407-9eebc13701d9",
+    "68fd8ebc-363c-5fca-ab01-ab4dcbc62fb1"
+  ],
+  "textures": [
+    {
+      "name": "mirror.png",
+      "uuid": "3fbf8fbe-7ca0-5138-b111-6a7cdc9cbc08",
+      "id": "0",
+      "namespace": "hongyuan",
+      "folder": "item",
+      "uv_width": 16,
+      "uv_height": 16,
+      "width": 64,
+      "height": 64,
+      "internal": true,
+      "mode": "bitmap",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEC0lEQVR4nO2bS0wTQRjHvxkWLSXhYVtqC4ES0Ei8gIlRTxIlMZ44GQ+euJgYDkRvBo3RxIuJMdyMCTfFg/HggXgQEwiJCTHhFbQISAuWlgotgUpb9bBmqy3LsjvdnX102/V3WLadnZ35/3ce38wWAIuD1N5g4MlDlpTed7NfdRkkrnR3Est/9WaUWD7SS7jeZuQTLtcMpIVor7de9PpweE1TE2hE5zMBqREvJTyfGTQmSIlv8Lrz5g2Fo5ImIKXilYjWygSheMeRqszfCluF7LKlTGDyZZyemsgV3uRrBbWsBJf+nfUrFp8VniWVTsk2gWspQhM4MBgoXikk8XwT5CLWXXChxPPvTyuexgTh/RmpPj82OpLr84sLftASsdlBrHJyxNN0B2ILGNBowKOFRryaloBLRTytCQz/w/nOLkMGPKUzgVKUdAcMJoT26dO0BCx3VNYbLcJcGhOY7Imeo76SGcDo7oBpV3Zq4YfC/KdfaT8E6XRal5bAjwSzoTDmX6j3yK/k6etlgikGwT6ZCyGtTRBbDWIwOVqZEIvviH6PwSDUDH56tYTcLKB3AMQFPseOt2XO2zvOIFoTbDab6qcv3BHCoDN7UR+9eDUtgST+gAH8yppNPI0J+cTnDNCqcrTi821d05ggR7xuXUDNk99N/lJtglzxoqEwwEhBNj6FJnARodKBUTjVyWlZSIv9AK32/4ULIjkmSLUYud0Kqdn/l5rbzfbygwQq5ddeckCl/vLzP3lAYAIaPA729KlWqKmyQ6uvDgaHxmB5Zd2QumGwOBgsDgaLg8HiYLA4GCwOBouDoEhpbnSKRoiB1c2MJq+7hm1pqIE6VzV8mAxA5PuO9IZIMcKtAu/1XYYLZ1vghM8JTe5KSCZ/Kr4Pwx1cjmq2t6cLZuaCsL2dhPlAFMLr8Zxjblcte/fWVZic/QKJxC58nA5AMLSRS29udLOPH9yA2c9LsLUVh+F3k7AU3IvkWpo97POndzL5Y7EovHw9Dv7FMBJGg6SKhiIxXVorAyaBC4VJhIZjqsvoaKvfZ/KUfw2ZxgBuHVAIGDAJ3CLI0gYMDo1Z24BlA5a/XJ8vmWmw5FpA+0kfcRqc/hREJR0Jtis0oM5ZxT663Q3jEwsQXt+GVCoF/kAcopsJa0SCWoHB4jDZUJh0EcZkn+wV5Dc4uIyc/2sgggpqQG/P3x9ISOF0uIjpXs9RYrrHQ85/7lKvboOcLANm5oLEi2pr48T0za0fxPTIBjl/IWG4A7cCJF7ElBHTuRUgCYx/y6rM9WsXc13x2Yv3yDAD5gMH/5WEz6Fvm+SbzK0S08vLzTvWMtyBv/a3GgyYCKOaPR8MFgeDxWGgSOF+PnN/4O2+7+z2wwCQKFidoBj5Aylr7OwABEc4AAAAAElFTkSuQmCC"
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -45
+      ],
+      "translation": [
+        0.15,
+        0.15,
+        0
+      ],
+      "scale": [
+        1.135,
+        1.135,
+        1.135
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0.5,
+        0
+      ],
+      "scale": [
+        0.92,
+        0.92,
+        0.92
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        -17,
+        -23
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        -10,
+        -24,
+        0
+      ],
+      "translation": [
+        0,
+        1.67,
+        -2.65
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -10,
+        -24,
+        0
+      ],
+      "translation": [
+        0,
+        1.67,
+        -2.65
+      ],
+      "scale": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -14,
+        -25,
+        0
+      ],
+      "translation": [
+        -2,
+        5.1,
+        -3
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -14,
+        -25,
+        0
+      ],
+      "translation": [
+        -2,
+        5.1,
+        -3
+      ],
+      "scale": [
+        0.82,
+        0.82,
+        0.82
+      ]
+    }
+  }
+}

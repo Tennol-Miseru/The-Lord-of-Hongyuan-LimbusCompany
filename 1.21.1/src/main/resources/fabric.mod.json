@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "hongyuan",
+  "version": "${version}",
+  "name": "The Lord of Hongyuan-LimbusCompany",
+  "description": "全体黑兽，回应于我！",
+  "authors": ["Hongyuan"],
+  "environment": "*",
+  "icon": "assets/hongyuan/icon.png",
+  "entrypoints": {
+    "main": ["dev.hongyuan.Hongyuan"],
+    "client": ["dev.hongyuan.client.CourtClient"],
+    "fabric-gametest": []
+  },
+  "mixins": ["hongyuan.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21"
+  }
+}

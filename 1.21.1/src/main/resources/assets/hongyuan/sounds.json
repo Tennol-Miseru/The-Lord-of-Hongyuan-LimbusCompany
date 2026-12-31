@@ -1,0 +1,740 @@
+{
+  "hare_cut1": {
+    "subtitle": "subtitles.hongyuan.hare_cut1",
+    "sounds": [
+      "hongyuan:hare/hare_cut1"
+    ]
+  },
+  "hare_cut2": {
+    "subtitle": "subtitles.hongyuan.hare_cut2",
+    "sounds": [
+      "hongyuan:hare/hare_cut2"
+    ]
+  },
+  "hare_cut3": {
+    "subtitle": "subtitles.hongyuan.hare_cut3",
+    "sounds": [
+      "hongyuan:hare/hare_cut3"
+    ]
+  },
+  "hare_crush": {
+    "subtitle": "subtitles.hongyuan.hare_crush",
+    "sounds": [
+      "hongyuan:hare/hare_crush"
+    ]
+  },
+  "hare_bind": {
+    "subtitle": "subtitles.hongyuan.hare_bind",
+    "sounds": [
+      "hongyuan:hare/hare_bind"
+    ]
+  },
+  "hare_burst": {
+    "subtitle": "subtitles.hongyuan.hare_burst",
+    "sounds": [
+      "hongyuan:hare/hare_burst"
+    ]
+  },
+  "hare_end": {
+    "subtitle": "subtitles.hongyuan.hare_end",
+    "sounds": [
+      "hongyuan:hare/hare_end"
+    ]
+  },
+  "hare_kill": {
+    "subtitle": "subtitles.hongyuan.hare_kill",
+    "sounds": [
+      "hongyuan:hare/hare_kill"
+    ]
+  },
+  "hare_fall": {
+    "subtitle": "subtitles.hongyuan.hare_fall",
+    "sounds": [
+      "hongyuan:hare/hare_fall"
+    ]
+  },
+  "hare_effort": {
+    "subtitle": "subtitles.hongyuan.hare_effort",
+    "sounds": [
+      "hongyuan:hare/hare_effort"
+    ]
+  },
+  "hare_effort1": {
+    "subtitle": "subtitles.hongyuan.hare_effort1",
+    "sounds": [
+      "hongyuan:hare/hare_effort1"
+    ]
+  },
+  "hare_call1": {
+    "subtitle": "subtitles.hongyuan.hare_call1",
+    "sounds": [
+      "hongyuan:hare/hare_call1"
+    ]
+  },
+  "hare_effort2": {
+    "subtitle": "subtitles.hongyuan.hare_effort2",
+    "sounds": [
+      "hongyuan:hare/hare_effort2"
+    ]
+  },
+  "hare_call2": {
+    "subtitle": "subtitles.hongyuan.hare_call2",
+    "sounds": [
+      "hongyuan:hare/hare_call2"
+    ]
+  },
+  "hare_effort3": {
+    "subtitle": "subtitles.hongyuan.hare_effort3",
+    "sounds": [
+      "hongyuan:hare/hare_effort3"
+    ]
+  },
+  "hare_call3": {
+    "subtitle": "subtitles.hongyuan.hare_call3",
+    "sounds": [
+      "hongyuan:hare/hare_call3"
+    ]
+  },
+  "hare_effort4": {
+    "subtitle": "subtitles.hongyuan.hare_effort4",
+    "sounds": [
+      "hongyuan:hare/hare_effort4"
+    ]
+  },
+  "hare_call4": {
+    "subtitle": "subtitles.hongyuan.hare_call4",
+    "sounds": [
+      "hongyuan:hare/hare_call4"
+    ]
+  },
+  "hare_effort5": {
+    "subtitle": "subtitles.hongyuan.hare_effort5",
+    "sounds": [
+      "hongyuan:hare/hare_effort5"
+    ]
+  },
+  "horse_call1": {
+    "subtitle": "subtitles.hongyuan.horse_call1",
+    "sounds": [
+      "hongyuan:horse/horse_call1"
+    ]
+  },
+  "horse_call2": {
+    "subtitle": "subtitles.hongyuan.horse_call2",
+    "sounds": [
+      "hongyuan:horse/horse_call2"
+    ]
+  },
+  "horse_kill": {
+    "subtitle": "subtitles.hongyuan.horse_kill",
+    "sounds": [
+      "hongyuan:horse/horse_kill"
+    ]
+  },
+  "horse_voice": {
+    "subtitle": "subtitles.hongyuan.horse_voice",
+    "sounds": [
+      "hongyuan:horse/horse_voice"
+    ]
+  },
+  "horse_spin": {
+    "subtitle": "subtitles.hongyuan.horse_spin",
+    "sounds": [
+      "hongyuan:horse/horse_spin"
+    ]
+  },
+  "horse_wind": {
+    "subtitle": "subtitles.hongyuan.horse_wind",
+    "sounds": [
+      "hongyuan:horse/horse_wind"
+    ]
+  },
+  "horse_rush": {
+    "subtitle": "subtitles.hongyuan.horse_rush",
+    "sounds": [
+      "hongyuan:horse/horse_rush"
+    ]
+  },
+  "horse_final": {
+    "subtitle": "subtitles.hongyuan.horse_final",
+    "sounds": [
+      "hongyuan:horse/horse_final"
+    ]
+  },
+  "horse_cut1": {
+    "subtitle": "subtitles.hongyuan.horse_cut1",
+    "sounds": [
+      "hongyuan:horse/horse_cut1"
+    ]
+  },
+  "horse_effort1": {
+    "subtitle": "subtitles.hongyuan.horse_effort1",
+    "sounds": [
+      "hongyuan:horse/horse_effort1"
+    ]
+  },
+  "horse_heavy1": {
+    "subtitle": "subtitles.hongyuan.horse_heavy1",
+    "sounds": [
+      "hongyuan:horse/horse_heavy1"
+    ]
+  },
+  "horse_cut2": {
+    "subtitle": "subtitles.hongyuan.horse_cut2",
+    "sounds": [
+      "hongyuan:horse/horse_cut2"
+    ]
+  },
+  "horse_effort2": {
+    "subtitle": "subtitles.hongyuan.horse_effort2",
+    "sounds": [
+      "hongyuan:horse/horse_effort2"
+    ]
+  },
+  "horse_heavy2": {
+    "subtitle": "subtitles.hongyuan.horse_heavy2",
+    "sounds": [
+      "hongyuan:horse/horse_heavy2"
+    ]
+  },
+  "horse_cut3": {
+    "subtitle": "subtitles.hongyuan.horse_cut3",
+    "sounds": [
+      "hongyuan:horse/horse_cut3"
+    ]
+  },
+  "horse_effort3": {
+    "subtitle": "subtitles.hongyuan.horse_effort3",
+    "sounds": [
+      "hongyuan:horse/horse_effort3"
+    ]
+  },
+  "horse_heavy3": {
+    "subtitle": "subtitles.hongyuan.horse_heavy3",
+    "sounds": [
+      "hongyuan:horse/horse_heavy3"
+    ]
+  },
+  "horse_heavy4": {
+    "subtitle": "subtitles.hongyuan.horse_heavy4",
+    "sounds": [
+      "hongyuan:horse/horse_heavy4"
+    ]
+  },
+  "air": {
+    "subtitle": "subtitles.hongyuan.air",
+    "sounds": [
+      "hongyuan:monarch/air"
+    ]
+  },
+  "cut": {
+    "subtitle": "subtitles.hongyuan.cut",
+    "sounds": [
+      "hongyuan:monarch/cut"
+    ]
+  },
+  "sweep": {
+    "subtitle": "subtitles.hongyuan.sweep",
+    "sounds": [
+      "hongyuan:monarch/sweep"
+    ]
+  },
+  "crush": {
+    "subtitle": "subtitles.hongyuan.crush",
+    "sounds": [
+      "hongyuan:monarch/crush"
+    ]
+  },
+  "spin": {
+    "subtitle": "subtitles.hongyuan.spin",
+    "sounds": [
+      "hongyuan:monarch/spin"
+    ]
+  },
+  "brace": {
+    "subtitle": "subtitles.hongyuan.brace",
+    "sounds": [
+      "hongyuan:monarch/brace"
+    ]
+  },
+  "slam": {
+    "subtitle": "subtitles.hongyuan.slam",
+    "sounds": [
+      "hongyuan:monarch/slam"
+    ]
+  },
+  "leap": {
+    "subtitle": "subtitles.hongyuan.leap",
+    "sounds": [
+      "hongyuan:monarch/leap"
+    ]
+  },
+  "down": {
+    "subtitle": "subtitles.hongyuan.down",
+    "sounds": [
+      "hongyuan:monarch/down"
+    ]
+  },
+  "quake": {
+    "subtitle": "subtitles.hongyuan.quake",
+    "sounds": [
+      "hongyuan:monarch/quake"
+    ]
+  },
+  "solo_cut": {
+    "subtitle": "subtitles.hongyuan.solo_cut",
+    "sounds": [
+      "hongyuan:monarch/solo_cut"
+    ]
+  },
+  "solo_leap": {
+    "subtitle": "subtitles.hongyuan.solo_leap",
+    "sounds": [
+      "hongyuan:monarch/solo_leap"
+    ]
+  },
+  "solo_heavy": {
+    "subtitle": "subtitles.hongyuan.solo_heavy",
+    "sounds": [
+      "hongyuan:monarch/solo_heavy"
+    ]
+  },
+  "solo_impact": {
+    "subtitle": "subtitles.hongyuan.solo_impact",
+    "sounds": [
+      "hongyuan:monarch/solo_impact"
+    ]
+  },
+  "air_1": {
+    "subtitle": "subtitles.hongyuan.air_1",
+    "sounds": [
+      "hongyuan:monarch/leap"
+    ]
+  },
+  "air_2": {
+    "subtitle": "subtitles.hongyuan.air_2",
+    "sounds": [
+      "hongyuan:monarch/spin"
+    ]
+  },
+  "air_45": {
+    "subtitle": "subtitles.hongyuan.air_45",
+    "sounds": [
+      "hongyuan:monarch/air_45"
+    ]
+  },
+  "rise": {
+    "subtitle": "subtitles.hongyuan.rise",
+    "sounds": [
+      "hongyuan:monarch/rise"
+    ]
+  },
+  "order_open": {
+    "subtitle": "subtitles.hongyuan.order_open",
+    "sounds": [
+      "hongyuan:monarch/order_open"
+    ]
+  },
+  "name_hare": {
+    "subtitle": "subtitles.hongyuan.name_hare",
+    "sounds": [
+      "hongyuan:monarch/name_hare"
+    ]
+  },
+  "order_hare": {
+    "subtitle": "subtitles.hongyuan.order_hare",
+    "sounds": [
+      "hongyuan:monarch/order_hare"
+    ]
+  },
+  "name_horse": {
+    "subtitle": "subtitles.hongyuan.name_horse",
+    "sounds": [
+      "hongyuan:monarch/name_horse"
+    ]
+  },
+  "order_horse": {
+    "subtitle": "subtitles.hongyuan.order_horse",
+    "sounds": [
+      "hongyuan:monarch/order_horse"
+    ]
+  },
+  "name_serpent": {
+    "subtitle": "subtitles.hongyuan.name_serpent",
+    "sounds": [
+      "hongyuan:monarch/name_serpent"
+    ]
+  },
+  "order_serpent": {
+    "subtitle": "subtitles.hongyuan.order_serpent",
+    "sounds": [
+      "hongyuan:monarch/order_serpent"
+    ]
+  },
+  "name_rooster": {
+    "subtitle": "subtitles.hongyuan.name_rooster",
+    "sounds": [
+      "hongyuan:monarch/name_rooster"
+    ]
+  },
+  "order_rooster": {
+    "subtitle": "subtitles.hongyuan.order_rooster",
+    "sounds": [
+      "hongyuan:monarch/order_rooster"
+    ]
+  },
+  "name_ram": {
+    "subtitle": "subtitles.hongyuan.name_ram",
+    "sounds": [
+      "hongyuan:monarch/name_ram"
+    ]
+  },
+  "order_ram": {
+    "subtitle": "subtitles.hongyuan.order_ram",
+    "sounds": [
+      "hongyuan:monarch/order_ram"
+    ]
+  },
+  "ram_dull1": {
+    "subtitle": "subtitles.hongyuan.ram_dull1",
+    "sounds": [
+      "hongyuan:ram/ram_dull1"
+    ]
+  },
+  "ram_dull2": {
+    "subtitle": "subtitles.hongyuan.ram_dull2",
+    "sounds": [
+      "hongyuan:ram/ram_dull2"
+    ]
+  },
+  "ram_shock": {
+    "subtitle": "subtitles.hongyuan.ram_shock",
+    "sounds": [
+      "hongyuan:ram/ram_shock"
+    ]
+  },
+  "ram_heavy": {
+    "subtitle": "subtitles.hongyuan.ram_heavy",
+    "sounds": [
+      "hongyuan:ram/ram_heavy"
+    ]
+  },
+  "ram_final": {
+    "subtitle": "subtitles.hongyuan.ram_final",
+    "sounds": [
+      "hongyuan:ram/ram_final"
+    ]
+  },
+  "ram_voice": {
+    "subtitle": "subtitles.hongyuan.ram_voice",
+    "sounds": [
+      "hongyuan:ram/ram_voice"
+    ]
+  },
+  "ram_kill": {
+    "subtitle": "subtitles.hongyuan.ram_kill",
+    "sounds": [
+      "hongyuan:ram/ram_kill"
+    ]
+  },
+  "ram_fall": {
+    "subtitle": "subtitles.hongyuan.ram_fall",
+    "sounds": [
+      "hongyuan:ram/ram_fall"
+    ]
+  },
+  "ram_hit1": {
+    "subtitle": "subtitles.hongyuan.ram_hit1",
+    "sounds": [
+      "hongyuan:ram/ram_hit1"
+    ]
+  },
+  "ram_call1": {
+    "subtitle": "subtitles.hongyuan.ram_call1",
+    "sounds": [
+      "hongyuan:ram/ram_call1"
+    ]
+  },
+  "ram_effort1": {
+    "subtitle": "subtitles.hongyuan.ram_effort1",
+    "sounds": [
+      "hongyuan:ram/ram_effort1"
+    ]
+  },
+  "ram_hit2": {
+    "subtitle": "subtitles.hongyuan.ram_hit2",
+    "sounds": [
+      "hongyuan:ram/ram_hit2"
+    ]
+  },
+  "ram_call2": {
+    "subtitle": "subtitles.hongyuan.ram_call2",
+    "sounds": [
+      "hongyuan:ram/ram_call2"
+    ]
+  },
+  "ram_effort2": {
+    "subtitle": "subtitles.hongyuan.ram_effort2",
+    "sounds": [
+      "hongyuan:ram/ram_effort2"
+    ]
+  },
+  "ram_hit3": {
+    "subtitle": "subtitles.hongyuan.ram_hit3",
+    "sounds": [
+      "hongyuan:ram/ram_hit3"
+    ]
+  },
+  "ram_call3": {
+    "subtitle": "subtitles.hongyuan.ram_call3",
+    "sounds": [
+      "hongyuan:ram/ram_call3"
+    ]
+  },
+  "ram_effort3": {
+    "subtitle": "subtitles.hongyuan.ram_effort3",
+    "sounds": [
+      "hongyuan:ram/ram_effort3"
+    ]
+  },
+  "ram_call4": {
+    "subtitle": "subtitles.hongyuan.ram_call4",
+    "sounds": [
+      "hongyuan:ram/ram_call4"
+    ]
+  },
+  "ram_effort4": {
+    "subtitle": "subtitles.hongyuan.ram_effort4",
+    "sounds": [
+      "hongyuan:ram/ram_effort4"
+    ]
+  },
+  "rooster_cut1": {
+    "subtitle": "subtitles.hongyuan.rooster_cut1",
+    "sounds": [
+      "hongyuan:rooster/rooster_cut1"
+    ]
+  },
+  "rooster_cut2": {
+    "subtitle": "subtitles.hongyuan.rooster_cut2",
+    "sounds": [
+      "hongyuan:rooster/rooster_cut1"
+    ]
+  },
+  "rooster_cut3": {
+    "subtitle": "subtitles.hongyuan.rooster_cut3",
+    "sounds": [
+      "hongyuan:rooster/rooster_cut3"
+    ]
+  },
+  "rooster_cut4": {
+    "subtitle": "subtitles.hongyuan.rooster_cut4",
+    "sounds": [
+      "hongyuan:rooster/rooster_cut4"
+    ]
+  },
+  "rooster_cut5": {
+    "subtitle": "subtitles.hongyuan.rooster_cut5",
+    "sounds": [
+      "hongyuan:rooster/rooster_cut5"
+    ]
+  },
+  "rooster_art1": {
+    "subtitle": "subtitles.hongyuan.rooster_art1",
+    "sounds": [
+      "hongyuan:rooster/rooster_art1"
+    ]
+  },
+  "rooster_art2": {
+    "subtitle": "subtitles.hongyuan.rooster_art2",
+    "sounds": [
+      "hongyuan:rooster/rooster_art2"
+    ]
+  },
+  "rooster_art3": {
+    "subtitle": "subtitles.hongyuan.rooster_art3",
+    "sounds": [
+      "hongyuan:rooster/rooster_art3"
+    ]
+  },
+  "rooster_art4": {
+    "subtitle": "subtitles.hongyuan.rooster_art4",
+    "sounds": [
+      "hongyuan:rooster/rooster_art4"
+    ]
+  },
+  "rooster_start": {
+    "subtitle": "subtitles.hongyuan.rooster_start",
+    "sounds": [
+      "hongyuan:rooster/rooster_start"
+    ]
+  },
+  "rooster_voice": {
+    "subtitle": "subtitles.hongyuan.rooster_voice",
+    "sounds": [
+      "hongyuan:rooster/rooster_voice"
+    ]
+  },
+  "rooster_call1": {
+    "subtitle": "subtitles.hongyuan.rooster_call1",
+    "sounds": [
+      "hongyuan:rooster/rooster_call1"
+    ]
+  },
+  "rooster_call2": {
+    "subtitle": "subtitles.hongyuan.rooster_call2",
+    "sounds": [
+      "hongyuan:rooster/rooster_call2"
+    ]
+  },
+  "rooster_kill": {
+    "subtitle": "subtitles.hongyuan.rooster_kill",
+    "sounds": [
+      "hongyuan:rooster/rooster_kill"
+    ]
+  },
+  "rooster_fall": {
+    "subtitle": "subtitles.hongyuan.rooster_fall",
+    "sounds": [
+      "hongyuan:rooster/rooster_fall"
+    ]
+  },
+  "rooster_effort1": {
+    "subtitle": "subtitles.hongyuan.rooster_effort1",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort1"
+    ]
+  },
+  "rooster_effort2": {
+    "subtitle": "subtitles.hongyuan.rooster_effort2",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort2"
+    ]
+  },
+  "rooster_effort3": {
+    "subtitle": "subtitles.hongyuan.rooster_effort3",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort3"
+    ]
+  },
+  "rooster_effort4": {
+    "subtitle": "subtitles.hongyuan.rooster_effort4",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort4"
+    ]
+  },
+  "rooster_effort5": {
+    "subtitle": "subtitles.hongyuan.rooster_effort5",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort5"
+    ]
+  },
+  "rooster_effort6": {
+    "subtitle": "subtitles.hongyuan.rooster_effort6",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort6"
+    ]
+  },
+  "rooster_effort7": {
+    "subtitle": "subtitles.hongyuan.rooster_effort7",
+    "sounds": [
+      "hongyuan:rooster/rooster_effort7"
+    ]
+  },
+  "serpent_call1": {
+    "subtitle": "subtitles.hongyuan.serpent_call1",
+    "sounds": [
+      "hongyuan:serpent/serpent_call1"
+    ]
+  },
+  "serpent_call2": {
+    "subtitle": "subtitles.hongyuan.serpent_call2",
+    "sounds": [
+      "hongyuan:serpent/serpent_call2"
+    ]
+  },
+  "serpent_call3": {
+    "subtitle": "subtitles.hongyuan.serpent_call3",
+    "sounds": [
+      "hongyuan:serpent/serpent_call3"
+    ]
+  },
+  "serpent_kill": {
+    "subtitle": "subtitles.hongyuan.serpent_kill",
+    "sounds": [
+      "hongyuan:serpent/serpent_kill"
+    ]
+  },
+  "serpent_fall": {
+    "subtitle": "subtitles.hongyuan.serpent_fall",
+    "sounds": [
+      "hongyuan:serpent/serpent_fall"
+    ]
+  },
+  "serpent_voice": {
+    "subtitle": "subtitles.hongyuan.serpent_voice",
+    "sounds": [
+      "hongyuan:serpent/serpent_voice"
+    ]
+  },
+  "serpent_duet": {
+    "subtitle": "subtitles.hongyuan.serpent_duet",
+    "sounds": [
+      "hongyuan:serpent/serpent_duet"
+    ]
+  },
+  "serpent_spin": {
+    "subtitle": "subtitles.hongyuan.serpent_spin",
+    "sounds": [
+      "hongyuan:serpent/serpent_spin"
+    ]
+  },
+  "serpent_rush": {
+    "subtitle": "subtitles.hongyuan.serpent_rush",
+    "sounds": [
+      "hongyuan:serpent/serpent_rush"
+    ]
+  },
+  "serpent_stab1": {
+    "subtitle": "subtitles.hongyuan.serpent_stab1",
+    "sounds": [
+      "hongyuan:serpent/serpent_stab1"
+    ]
+  },
+  "serpent_effort1": {
+    "subtitle": "subtitles.hongyuan.serpent_effort1",
+    "sounds": [
+      "hongyuan:serpent/serpent_effort1"
+    ]
+  },
+  "serpent_stab2": {
+    "subtitle": "subtitles.hongyuan.serpent_stab2",
+    "sounds": [
+      "hongyuan:serpent/serpent_stab2"
+    ]
+  },
+  "serpent_effort2": {
+    "subtitle": "subtitles.hongyuan.serpent_effort2",
+    "sounds": [
+      "hongyuan:serpent/serpent_effort2"
+    ]
+  },
+  "serpent_stab3": {
+    "subtitle": "subtitles.hongyuan.serpent_stab3",
+    "sounds": [
+      "hongyuan:serpent/serpent_stab3"
+    ]
+  },
+  "serpent_effort3": {
+    "subtitle": "subtitles.hongyuan.serpent_effort3",
+    "sounds": [
+      "hongyuan:serpent/serpent_effort3"
+    ]
+  },
+  "serpent_effort4": {
+    "subtitle": "subtitles.hongyuan.serpent_effort4",
+    "sounds": [
+      "hongyuan:serpent/serpent_effort4"
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "parent": "builtin/entity",
+  "gui_light": "front",
+  "textures": {
+    "particle": "hongyuan:item/hare_pin"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        5,
+        -12,
+        0
+      ],
+      "translation": [
+        0.18,
+        0.06,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -15,
+        -10
+      ],
+      "translation": [
+        0.95,
+        3.23,
+        -3.96
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -15,
+        -10
+      ],
+      "translation": [
+        0.95,
+        3.23,
+        -3.96
+      ],
+      "scale": [
+        0.57,
+        0.57,
+        0.57
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        90,
+        14,
+        -7
+      ],
+      "translation": [
+        0.56,
+        0.11,
+        -2.65
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        90,
+        14,
+        -7
+      ],
+      "translation": [
+        0.56,
+        0.11,
+        -2.65
+      ],
+      "scale": [
+        0.73,
+        0.73,
+        0.73
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        24,
+        -14
+      ],
+      "translation": [
+        0,
+        1.39,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}
